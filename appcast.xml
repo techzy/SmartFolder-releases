@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>SmartFolder</title>
+    <language>en</language>
+    <item>
+      <title>SmartFolder 0.2</title>
+      <pubDate>Thu, 19 Nov 2026 20:24:36 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First version with automatic updates. Also reads page 1 of every PDF with OCR for better sorting.</p>]]></description>
+      <enclosure url="https://github.com/techzy/SmartFolder-releases/releases/download/v0.2/SmartFolder-0.2.zip" type="application/octet-stream" sparkle:edSignature="HYanPc+lqsLaqAOoqkdVnmXlune96XRFKVD4HhlNs1HwvURuT8qp0cbC76NExdcgFYKTqWR6+yQhcYHOLt4/Dw==" length="1865458" />
+    </item>
+  </channel>
+</rss>
